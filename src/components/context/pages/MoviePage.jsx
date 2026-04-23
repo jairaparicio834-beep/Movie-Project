@@ -38,7 +38,7 @@ const MoviePage = () => {
                 }}>Go To Home</button></Link>
             <div className='min-h-screen bg-zinc-950 text-white flex flex-col lg:flex-row'>
                 {/* Left - Poster */}
-                <figure className='w-full h-72 sm:h-96 lg:w-96 lg:sticky lg:top-0 lg:h-screen flex-shrink-0'>
+                <figure className='w-full h-72 sm:h-96 lg:w-96 lg:sticky lg:top-0 lg:h-screen shrink-0'>
                     <img
                         className='w-full h-full object-contain lg:object-cover'
                         src={`https://image.tmdb.org/t/p/w500${selectedMovie?.poster_path}`}
@@ -79,7 +79,7 @@ const MoviePage = () => {
                         .filter(movie => movie.id !== selectedMovie?.id)
                         .slice(0, 6)
                         .map(movie => (
-                            <div key={movie.id} className='flex-shrink-0'>
+                            <div key={movie.id} className='shrink-0'>
                                 <Movie movie={movie} />
                             </div>
 
