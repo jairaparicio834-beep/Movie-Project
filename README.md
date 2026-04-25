@@ -1,16 +1,17 @@
-# React + Vite
+# Movie Search Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<img width="1416" height="685" alt="Screenshot 2026-04-24 at 10 05 57 PM" src="https://github.com/user-attachments/assets/9db16b3a-e4ee-444b-9612-05eb5ad41ca7" />
 
-Currently, two official plugins are available:
+Displayed and deployed a movie search where the user can search and learn more about their favorite movies. A deboucer is used to make sure movie searches are effective and effecient.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Install Packages
 
-## React Compiler
+```bash
+npm i
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# Install App
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm run dev
+```
